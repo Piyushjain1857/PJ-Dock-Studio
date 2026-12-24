@@ -1,4 +1,4 @@
-// swift-tools-version: 5.9
+// swift-tools-version: 6.0
 import PackageDescription
 
 let package = Package(
@@ -11,6 +11,11 @@ let package = Package(
         .executableTarget(
             name: "PJDockStudio",
             path: "Sources/PJDockStudio"
+        ),
+        .testTarget(
+            name: "PJDockStudioTests",
+            dependencies: ["PJDockStudio"],
+            path: "Tests/PJDockStudioTests"
         )
     ]
 )
